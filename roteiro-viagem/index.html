@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PWA Geolocation - Roteiro de Viagem</title>
+
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" href="/img/pwa-icon-256.png" />
+    <meta name="theme-color" content="#ffffff" />
+</head>
+<body>
+    <section class="container">
+        <header class="cabecalho">
+            <h1 class="titulo"> Roteiro de Viagem</h1>
+        </header>
+
+        <div class="conteudo">
+            <header class="cabecalhoConteudo">
+                <h2>Geolocalização</h2>
+            </header>
+
+            <div class="conteudoLocalizacao">
+                <p>Latitude: <span id="latitude">0.0</span></p>
+                <p>Longitude: <span id="longitude">0.0</span></p>
+
+                <div>
+                    <button class="botao" id="localizacao">Capturar Localização Automática</button>
+                </div>
+
+                <hr style="margin: 20px 0;">
+
+                <h3>Localização Manual</h3>
+                <p>Digite as coordenadas abaixo:</p>
+                <input type="number" id="latManual" placeholder="Latitude" step="any" />
+                <input type="number" id="lonManual" placeholder="Longitude" step="any" />
+                <button class="botao" id="mostrarMapa">Mostrar no Mapa</button>
+
+             
+                <div id="mapa"></div>
+
+                <hr style="margin: 20px 0;">
+
+                <h3>Cadastrar Local</h3>
+                <input type="text" id="nomeLocal" placeholder="Nome do local" />
+                <button class="botao" id="salvarLocal">Salvar Local</button>
+
+                <h3>Locais Salvos</h3>
+                <ul id="listaLocais"></ul>
+            </div>
+        </div>
+
+        <footer class="rodape">
+            PWA - Roteiro de Viagem
+        </footer>
+    </section>
+
+    <script type="module" src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+body {
+    background: linear-gradient(135deg, #8EC5FC, #E0C3FC);
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.titulo {
+    text-align: center;
+    color: #ffffff;
+    font-size: 2.5em;
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.conteudo {
+    background: #ffffffcc;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    backdrop-filter: blur(5px);
+}
+
+.cabecalhoConteudo {
+    font-size: 1.4em;
+    font-weight: 600;
+    color: #4a4a4a;
+    margin-bottom: 10px;
+}
+
+.conteudoLocalizacao {
+    font-size: 1.2em;
+    font-weight: 500;
+    color: #555;
+}
+
+input {
+    padding: 12px;
+    margin: 10px 0;
+    border: 2px solid #d0cffe;
+    border-radius: 10px;
+    width: 48%;
+    font-size: 1em;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #7a5af8;
+    box-shadow: 0 0 8px rgba(122, 90, 248, 0.4);
+}
+
+.botao {
+    background: #6a5acd;
+    border: none;
+    color: white;
+    padding: 15px;
+    font-size: 1.1em;
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.2s;
+}
+
+.botao:hover {
+    background: #5246c0;
+}
+
+#mostrarMapa {
+    background: #4a90e2;
+}
+
+#mostrarMapa:hover {
+    background: #337ac7;
+}
+
+#mapa {
+    margin-top: 20px;
+    width: 100%;
+    height: 420px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+    border: 3px solid #ffffffaa;
+}
+
+.rodape {
+    margin-top: 25px;
+    text-align: center;
+    color: white;
+    font-size: 0.9em;
+    opacity: 0.9;
+}
